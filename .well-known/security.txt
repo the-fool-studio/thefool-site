@@ -1,0 +1,4 @@
+Contact: mailto:seguranca@thefool.com.br
+Preferred-Languages: pt-BR, en
+Canonical: https://thefool.com.br/.well-known/security.txt
+Expires: 2027-12-13T23:59:59.000Z
